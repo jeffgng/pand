@@ -1,0 +1,25 @@
+def func():
+    print("je suis Jeff")
+
+func()
+
+def parite(x):
+    if(x%2==0):
+        return "even"
+    else:
+        return"odd"
+print(parite(16))
+print(parite(7))
+
+def student(fname, lname):
+    print(fname, lname)
+student(fname="Jeff", lname="GNEGNE")
+student(lname="GNEGNE",fname="Jeff")
+
+def nameAge(name, age):
+    print("hi, I am", name)
+    print("My age is", age)
+print("case-1")
+nameAge("Jeff", 25)
+print("case-2")
+nameAge("GNEGNE",25)
