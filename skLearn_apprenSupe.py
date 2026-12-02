@@ -17,6 +17,5 @@ print("Score du modèle:" ,model.score(X,y))
 print("Predictions:")
 #print(model.predict(X))
 print(plt.scatter(X,y))
-
 plt.plot(X, model.predict(X), color='red')
 plt.show()
